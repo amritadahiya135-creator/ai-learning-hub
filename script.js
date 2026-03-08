@@ -1,0 +1,35 @@
+
+// smooth scroll button
+
+function scrollToSection(id){
+
+document.getElementById(id).scrollIntoView({
+behavior:'smooth'
+});
+
+}
+
+
+// simple form validation
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let message=document.getElementById("message").value;
+
+if(name=="" || email=="" || message=="")
+{
+
+alert("Please fill all fields");
+
+}
+else{
+
+alert("Message sent successfully!");
+
+}
+
+});
